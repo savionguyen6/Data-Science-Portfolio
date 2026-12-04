@@ -4,3 +4,6 @@
 
 
 ## [Housing Market Predictions](projects/Housing-Market-Predictions.md)
+
+
+## [Caffeine Analysis Project](projects/Caffeine-Analysis.md)
